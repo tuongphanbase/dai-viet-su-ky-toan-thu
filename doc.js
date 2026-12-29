@@ -72,10 +72,10 @@ for(let n=D0;n<=D1;n++){const a=nam.filter(N=>N.n===n);lop.push({n,a,chu:a.reduc
 const MAX=Math.max(...lop.map(x=>x.chu)); let dang=0, hop=null; // hop: tập mục đang lọc
 const DOI=[['Đinh',968,980],['Tiền Lê',981,1009],['Lý Thái Tổ',1010,1028],['Lý Thái Tông',1029,1054]];
 function ve(){
-  const W=thuoc.clientWidth-parseFloat(getComputedStyle(thuoc).paddingLeft)*2||300,b=W/SO,cao=30,day=38;let s='';
+  const W=thuoc.clientWidth-parseFloat(getComputedStyle(thuoc).paddingLeft)*2||300,b=W/SO,cao=24,day=38;let s='';
   lop.forEach((x,i)=>{
     const X=i*b,h=Math.max(1.5,Math.pow(x.chu/MAX,.6)*cao);
-    const k=hop?x.a.reduce((q,N)=>q+N.mm.reduce((z,M)=>z+(hop.has(M)?M.vi.length:0),0),0):x.chu, hk=k?Math.max(2,Math.pow(k/MAX,.6)*cao):0;
+    const k=hop?x.a.reduce((q,N)=>q+N.mm.reduce((z,M)=>z+(hop.has(M)?M.vi.length:0),0),0):x.chu, hk=!k?0:hop?Math.max(8,h):h; // đang lọc: cả cột năm ấy đậm lên, thấp nhất 8px cho dễ thấy
     if(hop)s+=`<rect x="${X}" y="${day-h}" width="${Math.max(1,b-1)}" height="${h}" fill="var(--ke)" opacity=".55"/>`;
     s+=`<rect x="${X}" y="${day-hk}" width="${Math.max(1,b-1)}" height="${hk}" fill="var(--${i===dang?'muc':'cot'})"/>`;
     if(x.h)s+=`<circle cx="${X+b/2-.5}" cy="${day-h-5}" r="${Math.min(2.6,b/2)}" fill="var(--huu)"/>`;
@@ -86,11 +86,11 @@ function ve(){
   thuoc.innerHTML=`<svg aria-hidden="true">${s}</svg>`;
 }
 function ghi(N){
-  if(!N)return; const i=(N.n||D0)-D0;
+  if(!N)return; const nn=N.n||SU[N.di].nam.find(y=>y[0])[0],i=nn-D0; // đoạn đầu mỗi đời: chỉ vào năm đầu đời ấy
   const d=SU[N.di].ten, vi=N.vi.replace(/〔.*$/,'').trim();
   $('#dang').innerHTML=N.n?`<b>${N.n}</b> ${esc(vi)}, ${d}`:`<b>${d}</b>`;
-  thuoc.setAttribute('aria-valuenow',N.n||D0);thuoc.setAttribute('aria-valuetext',(N.n?'Năm '+N.n+', ':'')+d);
-  if(N.n&&i!==dang){dang=i;ve()}
+  thuoc.setAttribute('aria-valuenow',nn);thuoc.setAttribute('aria-valuetext',(N.n?'Năm '+N.n+', ':'')+d);
+  if(i!==dang){dang=i;ve()}
 }
 const dem0=()=>{if(getComputedStyle($('#thanh')).position==='sticky')document.documentElement.style.setProperty('--bu',$('#thanh').offsetHeight+14+'px')};
 const toi=N=>{if(!N)return;if(N.el.classList.contains('an'))boLoc();dem0();try{history.replaceState(null,'','#'+N.id)}catch(e){}
@@ -106,7 +106,7 @@ thuoc.addEventListener('pointerup',()=>{if(keo){keo=false;toi(chon)}});
 thuoc.addEventListener('pointercancel',()=>{keo=false;theo()});
 thuoc.addEventListener('keydown',e=>{
   const b={ArrowRight:1,ArrowUp:1,ArrowLeft:-1,ArrowDown:-1,PageUp:10,PageDown:-10}[e.key];
-  let i=e.key==='Home'?0:e.key==='End'?SO-1:b?Math.max(0,Math.min(SO-1,dang+b)):-1; if(i<0)return; e.preventDefault();
+  let i=e.key==='Home'?0:e.key==='End'?SO-1:b?Math.max(0,Math.min(SO-1,dang+b-(b>0&&cuoi&&!cuoi.n?1:0))):-1; if(i<0)return; e.preventDefault();
   const huong=b<0||e.key==='End'?-1:1; while(lop[i]&&!lop[i].a.some(N=>!N.el.classList.contains('an')))i+=huong; if(lop[i])toi(lop[i].a.find(N=>!N.el.classList.contains('an')));
 });
 let cho=0,cuoi=null;

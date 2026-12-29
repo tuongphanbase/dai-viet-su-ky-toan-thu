@@ -5,6 +5,7 @@
 <title>Đại Việt sử ký toàn thư</title>
 <meta name="description" content="Đọc Đại Việt sử ký toàn thư theo từng giọng: người chép việc ở giữa, lời bàn của Lê Văn Hưu và Ngô Sĩ Liên ở hai bên. Trọn Bản kỷ quyển 1 và 2, từ năm 968 đến 1054, dịch từ chữ Hán.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23d3e1d7'/%3E%3Cpath d='M4 10h6v16H4z' fill='%23153c96'/%3E%3Cpath d='M13 5h6v21h-6z' fill='%2313221b'/%3E%3Cpath d='M22 13h6v13h-6z' fill='%238d1450'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;700&family=Literata:opsz,wght@7..72,400;7..72,700&display=swap">
 <style>
@@ -31,7 +32,7 @@ button{cursor:pointer;background:none;border:0}
 .dau{font-family:HanDau,HanNom,serif;font-weight:400}
 
 header{padding-block:44px 30px;display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:clamp(20px,5vw,72px);max-width:1180px;margin:auto}
-header>.dau{writing-mode:vertical-rl;font-size:clamp(40px,8.4vw,84px);line-height:1;color:var(--cot);letter-spacing:.04em}
+header>.dau{width:1em;font-size:clamp(40px,8.4vw,76px);line-height:1.06;overflow-wrap:anywhere;color:var(--cot)}
 h1{font-size:clamp(38px,7vw,78px);letter-spacing:-.02em;margin-bottom:.32em}
 .vao{font-size:clamp(19px,2vw,22px);max-width:34em}
 .vao b{font-weight:700}
@@ -114,7 +115,7 @@ mark{background:var(--danh);color:inherit}
  body{font-size:18px}html{--bu:164px}
  header{display:block;padding-block:26px 18px}
  header>.dau{float:left;margin:4px 16px 8px 0}
- #loc .chon{flex-wrap:nowrap;overflow-x:auto;margin-inline:-18px;padding:3px 18px}
+ #loc .chon{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:thin;scrollbar-color:var(--ke) transparent;margin-inline:-18px;padding:3px 18px}
  #loc .chon .nut{flex:none}
  #dang{flex-basis:100%}
  .hang .nut{flex:1 1 auto;justify-content:center;padding-inline:8px}
@@ -180,6 +181,6 @@ mark{background:var(--danh);color:inherit}
 </section></div>
 
 <script src="su.js"></script>
-<script src="doc.js?v=3"></script>
+<script src="doc.js?v=4"></script>
 </body>
 </html>
