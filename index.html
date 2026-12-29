@@ -15,7 +15,8 @@
 --huu:light-dark(#153c96,#a6c0ff);--lien:light-dark(#8d1450,#ff9fc6);--to:light-dark(#c2d5c8,#1a2a22);--danh:light-dark(#f4f18a,#5d5a12)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:132px}
+html{--bu:132px} /* khoảng chừa cho thanh trên khi nhảy tới một năm; đặt bằng scroll-margin ở chỗ đến, không đặt scroll-padding cho cả trang, để bấm hay Tab vào nút trên thanh không làm trang cuộn */
+section,.doi,.m{scroll-margin-top:var(--bu)}
 body{margin:0;background:var(--nen);color:var(--muc);font:19px/1.68 Literata,"Noto Serif",Georgia,serif;overflow-x:clip}
 h1,h2,h3{font-weight:700;line-height:1.12;margin:0;text-wrap:balance}
 p{margin:0 0 .75em;text-wrap:pretty}
@@ -110,7 +111,7 @@ mark{background:var(--danh);color:inherit}
 .ve h2{font-size:32px;margin-bottom:.5em}
 .ve h3{font-size:21px;margin:1.4em 0 .3em}
 @media (max-width:640px){
- body{font-size:18px}html{scroll-padding-top:164px}
+ body{font-size:18px}html{--bu:164px}
  header{display:block;padding-block:26px 18px}
  header>.dau{float:left;margin:4px 16px 8px 0}
  #loc .chon{flex-wrap:nowrap;overflow-x:auto;margin-inline:-18px;padding:3px 18px}
@@ -119,7 +120,7 @@ mark{background:var(--danh);color:inherit}
  .hang .nut{flex:1 1 auto;justify-content:center;padding-inline:8px}
  .dai{display:none}
 }
-@media (max-height:480px){#thanh{position:static}html{scroll-padding-top:12px}}
+@media (max-height:480px){#thanh{position:static}html{--bu:12px}}
 @media (prefers-reduced-motion:no-preference){.nut{transition:background-color .15s,border-color .15s}}
 @media print{#thanh,.gap,.hanb{display:none}}
 </style>
@@ -179,6 +180,6 @@ mark{background:var(--danh);color:inherit}
 </section></div>
 
 <script src="su.js"></script>
-<script src="doc.js"></script>
+<script src="doc.js?v=3"></script>
 </body>
 </html>

@@ -92,7 +92,7 @@ function ghi(N){
   thuoc.setAttribute('aria-valuenow',N.n||D0);thuoc.setAttribute('aria-valuetext',(N.n?'Năm '+N.n+', ':'')+d);
   if(N.n&&i!==dang){dang=i;ve()}
 }
-const dem0=()=>{if(getComputedStyle($('#thanh')).position==='sticky')document.documentElement.style.scrollPaddingTop=$('#thanh').offsetHeight+14+'px'};
+const dem0=()=>{if(getComputedStyle($('#thanh')).position==='sticky')document.documentElement.style.setProperty('--bu',$('#thanh').offsetHeight+14+'px')};
 const toi=N=>{if(!N)return;if(N.el.classList.contains('an'))boLoc();dem0();try{history.replaceState(null,'','#'+N.id)}catch(e){}
   const c=()=>N.el.scrollIntoView({block:'start'});c();setTimeout(()=>{c();theo()},60)};
 let keo=false,chon=null;
