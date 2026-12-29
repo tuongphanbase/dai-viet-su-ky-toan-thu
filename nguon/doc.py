@@ -2,7 +2,7 @@ import re,sys,os
 D=os.path.join(os.path.dirname(os.path.abspath(__file__)),'dich')
 def doc():
     doi=[];cur=None;e=None;loi=[]
-    for q,f in [(1,'1a'),(1,'1b'),(1,'1c'),(2,'2a'),(2,'2b'),(2,'2c')]:
+    for q,f in [(1,'1a'),(1,'1b'),(1,'1c'),(2,'2a'),(2,'2b'),(2,'2c'),(3,'3a'),(3,'3b'),(3,'3c')]:
         for n,l in enumerate(open(f'{D}/{f}.txt',encoding='utf8'),1):
             l=l.strip()
             if not l: continue
@@ -25,7 +25,7 @@ def doc():
     return doi,loi
 if __name__=='__main__':
     d,loi=doc(); print('loi',loi)
-    zb={1:0,2:0}
+    zb={1:0,2:0,3:0}
     for x in d:
         ms=[m for y in x['nam'] for m in y['m']]
         zb[x['q']]+=sum(len(m['z'].encode()) for m in ms)+sum(len(y['han'].encode()) for y in x['nam'])

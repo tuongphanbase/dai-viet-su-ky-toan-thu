@@ -1,0 +1,733 @@
+# 1101 | 辛巳龍符元年〈宋徽宗佶建中靖國元年〉 | Tân Tỵ, Long Phù năm thứ nhất〔Tống Huy Tông tên là Cát, Kiến Trung Tĩnh Quốc năm thứ nhất〕
+C> 春正月，改元，以太尉李常傑兼内侍判首都押衙行殿内外都知事。
+= Mùa xuân, tháng giêng, đổi niên hiệu, cho Thái úy Lý Thường Kiệt kiêm chức Nội thị phán thủ đô áp nha, Hành điện nội ngoại đô tri sự.
+@ nhasu
+
+C> 修延祐寺。
+= Sửa chùa Diên Hựu.
+* Chùa Diên Hựu nay quen gọi là chùa Một Cột.
+@ phat, xay
+
+# 1102 | 壬午二年〈宋崇寧元年〉 | Nhâm Ngọ, năm thứ hai〔Tống Sùng Ninh năm thứ nhất〕
+C> 春正月立春日，瑞雪降。
+= Mùa xuân, tháng giêng, ngày lập xuân, tuyết lành rơi.
+@ diem, thientai
+
+C> 二月，大水。
+= Tháng hai, nước lớn.
+@ thientai
+
+C> 命皇后、妃嬪齋戒設醮祈嗣。
+= Sai hoàng hậu và các phi tần ăn chay giữ mình, lập đàn chay cầu con nối.
+@ nhasu, phat
+
+# 1103 | 癸未三年〈宋崇寧二年〉 | Quý Mùi, năm thứ ba〔Tống Sùng Ninh năm thứ hai〕
+C> 春，太后發内府錢，贖貧家女之典命者嫁鰥夫。
+= Mùa xuân, thái hậu lấy tiền trong kho nội phủ chuộc những con gái nhà nghèo phải đem thân đi ở đợ, gả cho đàn ông không vợ.
+@ nhasu, tien, luat
+
+L> 史臣吳士連曰：女貧而至於雇賃，男貧而至於無妻，天下之窮民也。太后爲之造命，亦仁政之所施也。
+= Con gái nghèo đến nỗi phải đi ở thuê, con trai nghèo đến nỗi không có vợ, đó là hạng dân cùng khổ trong thiên hạ. Thái hậu gây dựng lại đời cho họ, cũng là một việc của nhân chính.
+
+C> 冬十月，演州人李覺謀反。初，覺學得奇術，能變草木爲人，招集亡賴，據本州築城作亂。事聞，命李常傑等討之。覺敗，出亡占城，餘黨悉平。
+= Mùa đông, tháng mười, người Diễn Châu là Lý Giác mưu phản. Trước đó Giác học được thuật lạ, có thể biến cỏ cây thành người, chiêu tập bọn vô lại, chiếm cứ châu mình, đắp thành làm loạn. Việc tâu lên, vua sai bọn Lý Thường Kiệt đi đánh. Giác thua, trốn sang Chiêm Thành, dư đảng dẹp yên hết.
+* Diễn Châu nay thuộc phía bắc Nghệ An.
+@ chien, diem
+
+C> 占城寇邊。
+= Chiêm Thành cướp phá biên giới.
+@ chien, banggiao
+
+# 1104 | 甲申四年〈宋崇寕三年〉 | Giáp Thân, năm thứ tư〔Tống Sùng Ninh năm thứ ba〕
+C> 春二月，命李常傑伐占城。初，李覺亡占城，言中國虚實。占城主制麻那因之入寇，復取制矩所献地哩等三州。至是，命李常傑擊破之，制麻那復納其地。
+= Mùa xuân, tháng hai, sai Lý Thường Kiệt đi đánh Chiêm Thành. Trước đó Lý Giác trốn sang Chiêm Thành, nói hết chỗ mạnh chỗ yếu của Trung Quốc. Vua Chiêm Thành là Chế Ma Na nhân đó vào cướp, lấy lại ba châu Địa Lý mà Chế Củ đã dâng. Đến đây vua sai Lý Thường Kiệt đánh tan, Chế Ma Na lại nộp đất ấy.
+* "Trung Quốc" ở đây là nước Đại Việt, cách sách tự gọi nước mình so với các nước chung quanh.
+@ chien, banggiao
+
+C> 三月，復定禁衞兵號。
+= Tháng ba, định lại tên hiệu các quân cấm vệ.
+@ chien
+
+# 1105 | 乙酉五年〈宋崇寕四年〉 | Ất Dậu, năm thứ năm〔Tống Sùng Ninh năm thứ tư〕
+C> 春，祠髙禖。
+= Mùa xuân, tế thần Cao Môi.
+* Cao Môi là vị thần coi việc hôn nhân và sinh con; vua tế để cầu con nối.
+@ nhasu
+
+C> 夏六月，太尉李常傑卒。贈入内殿都知檢校太尉平章軍國重事越國公，食邑萬户，以弟李常憲繼封侯爵。〈常傑，升龍太和坊人，世襲簮笏。多謀畧，有將才，少以姿貌揚逸，充黃門祗候，侍太宗。累迁内侍省都知。聖宗拜太保，授節鉞，經訪清化、乂安吏民；及親征占城，以爲前鋒將，俘獲占主制矩，以功拜輔國太傅，遙授諸鎮節度、同中書門下、上柱國、天子義弟、輔國上将軍、開國公，復以功拜太尉，卒。〉
+= Mùa hạ, tháng sáu, Thái úy Lý Thường Kiệt mất. Tặng chức Nhập nội điện đô tri, Kiểm hiệu Thái úy, Bình chương quân quốc trọng sự, tước Việt Quốc công, thực ấp vạn hộ, cho em là Lý Thường Hiến được nối phong tước hầu.〔Thường Kiệt người phường Thái Hòa ở Thăng Long, nhà nối đời làm quan. Ông nhiều mưu lược, có tài làm tướng, lúc trẻ vì dáng mặt tươi đẹp nổi trội được sung làm Hoàng môn chi hậu, hầu vua Thái Tông, thăng dần đến Nội thị sảnh đô tri. Thánh Tông phong làm Thái bảo, trao cờ tiết búa việt, đi xem xét quan lại và dân ở Thanh Hóa, Nghệ An. Đến khi vua thân đi đánh Chiêm Thành, cho làm tướng tiên phong, bắt được vua Chiêm là Chế Củ. Vì có công, được phong Phụ quốc Thái phó, trao danh hiệu Tiết độ các trấn, Đồng trung thư môn hạ, Thượng trụ quốc, Thiên tử nghĩa đệ, Phụ quốc thượng tướng quân, Khai quốc công. Lại vì có công được phong Thái úy, rồi mất.〕
+* Hoàng môn chi hậu là chức hầu cận trong cung cấm. Thiên tử nghĩa đệ: em nuôi của thiên tử.
+@ nhasu, chien
+
+C> 秋九月，作白甍㙮於延祐寺二，作石甍㙮於覧山寺三。時帝重修延祐寺，增於舊貫，浚蓮花臺池，名曰靈沼池。池之外，繚以畫廊；廊之外，又疏碧池，並架飛橋以通之。庭前立寳㙮。以月之朔望及夏之四月八日車駕臨幸，設祈祚之儀，陳浴仸之式，歲以爲常。
+= Mùa thu, tháng chín, làm hai ngọn tháp nóc trắng ở chùa Diên Hựu, ba ngọn tháp nóc đá ở chùa Lãm Sơn. Bấy giờ vua trùng tu chùa Diên Hựu, làm thêm so với cũ, đào sâu hồ quanh đài Hoa Sen, đặt tên là hồ Linh Chiểu. Ngoài hồ có hành lang vẽ bao quanh, ngoài hành lang lại khơi hồ Bích Trì, đều bắc cầu cong để đi qua. Trước sân dựng bảo tháp. Cứ ngày rằm, mồng một mỗi tháng và ngày mồng tám tháng tư mùa hạ, vua ngự xe đến, bày nghi lễ cầu phúc, mở lễ tắm Phật, hằng năm lấy làm lệ thường.
+@ phat, xay
+
+# 1106 | 丙戌六年〈宋崇寕五年〉 | Bính Tuất, năm thứ sáu〔Tống Sùng Ninh năm thứ năm〕
+C> 春正月，彗星見西方，長竟天。
+= Mùa xuân, tháng giêng, sao chổi hiện ở phương tây, dài suốt trời.
+* Sao chổi lớn năm 1106 cũng được chép ở nhiều nước khác.
+@ diem
+
+C> 太白晝見。
+= Sao Thái Bạch hiện ban ngày.
+* Thái Bạch là sao Kim.
+@ diem
+
+C> 赦除逆黨人。
+= Tha tội cho bè đảng làm phản.
+@ luat
+
+# 1107 | 丁亥七年〈宋大觀元年〉 | Đinh Hợi, năm thứ bảy〔Tống Đại Quan năm thứ nhất〕
+C> 夏，地震。
+= Mùa hạ, động đất.
+@ thientai
+
+# 1108 | 戊子八年〈宋大觀二年〉 | Mậu Tý, năm thứ tám〔Tống Đại Quan năm thứ hai〕
+C> 春二月，築堤于機舍坊。
+= Mùa xuân, tháng hai, đắp đê ở phường Cơ Xá.
+* Phường Cơ Xá ở ven sông Hồng, phía đông Thăng Long. Đây là con đê đầu tiên ở kinh thành được sách chép.
+@ xay, thientai
+
+C> 夏月不雨。
+= Các tháng mùa hạ không mưa.
+@ thientai
+
+# 1109 | 己丑九年〈宋大觀三年〉 | Kỷ Sửu, năm thứ chín〔Tống Đại Quan năm thứ ba〕
+C> 春，築洞靈臺。
+= Mùa xuân, đắp đài Động Linh.
+@ xay
+
+C> 秋七月，逆人蘇厚、杜崇謀反，遣兵討夷之。
+= Mùa thu, tháng bảy, bọn nghịch là Tô Hậu, Đỗ Sùng mưu phản, sai quân đánh dẹp được.
+@ chien
+
+# 1110 | 庚寅會祥大慶元年〈宋大觀四年〉 | Canh Dần, Hội Tường Đại Khánh năm thứ nhất〔Tống Đại Quan năm thứ tư〕
+C> 春，有婦人献鳯雛，具五色九苞。
+= Mùa xuân, có người đàn bà dâng chim phượng con, đủ năm màu, chín bộ lông.
+@ diem
+
+C> 徐文通献白虎；白馬，生距；檳榔，一本十二莖。
+= Từ Văn Thông dâng hổ trắng, ngựa trắng mọc cựa, cây cau một gốc mười hai thân.
+@ diem
+
+C> 秋八月，占城献白象。
+= Mùa thu, tháng tám, Chiêm Thành dâng voi trắng.
+@ banggiao
+
+# 1111 | 辛卯二年〈宋政和元年〉 | Tân Mão, năm thứ hai〔Tống Chính Hòa năm thứ nhất〕
+C> 春，清化府献檳榔一本九莖。
+= Mùa xuân, phủ Thanh Hóa dâng cây cau một gốc chín thân.
+@ diem
+
+C> 秋，大熟。
+= Mùa thu, được mùa to.
+
+C> 日重輪。
+= Mặt trời có hai quầng.
+@ diem
+
+# 1112 | 壬辰三年〈宋政和二年〉 | Nhâm Thìn, năm thứ ba〔Tống Chính Hòa năm thứ hai〕
+C> 春，甘露降。
+= Mùa xuân, móc ngọt sa.
+@ diem
+
+C> 占城献白象。
+= Chiêm Thành dâng voi trắng.
+@ banggiao
+
+C> 時帝春秋已高，無嗣，詔擇宗室子立爲嗣。帝弟崇賢侯〈缺名〉亦未有嗣。適石室山僧徐道行至侯家，與語祈嗣事。道行曰：「他日夫人臨誕時，必先相吿，盖爲之祈于山神也。」後三年，夫人因而有娠，生男陽煥。
+= Bấy giờ vua tuổi đã cao, không có con nối, xuống chiếu chọn con trong tông thất lập làm người nối. Em vua là Sùng Hiền hầu〔khuyết tên〕cũng chưa có con nối. Gặp khi nhà sư núi Thạch Thất là Từ Đạo Hạnh đến nhà hầu, hầu cùng nói chuyện cầu con. Đạo Hạnh nói: "Ngày sau khi nào phu nhân sắp sinh thì phải báo cho tôi trước, để tôi cầu khấn sơn thần cho." Ba năm sau, phu nhân nhân đó có thai, sinh con trai là Dương Hoán.
+* Dương Hoán về sau là vua Lý Thần Tông. Xem tiếp chuyện này ở năm 1116.
+@ nhasu, phat, diem
+
+# 1113 | 癸巳四年〈宋政和三年〉 | Quý Tỵ, năm thứ tư〔Tống Chính Hòa năm thứ ba〕
+C> 夏六月，真登州牧夫人公主李氏薨。〈夫人名玉嬌，奉乾王長子，聖宗鞠于宫中，及長封公主，適真登州牧黎氏。氏卒，自誓孀居，出家爲尼，至是薨，年七十有二，神宗尊爲尼師。〉
+= Mùa hạ, tháng sáu, phu nhân của châu mục Chân Đăng là công chúa họ Lý mất.〔Phu nhân tên là Ngọc Kiều, con cả của Phụng Càn Vương, được Thánh Tông nuôi trong cung. Lớn lên được phong công chúa, gả cho châu mục Chân Đăng họ Lê. Họ Lê mất, bà thề ở góa, xuất gia làm ni. Đến đây mất, thọ bảy mươi hai tuổi, Thần Tông tôn làm ni sư.〕
+* Bà là ni sư Diệu Nhân, người được Thiền uyển tập anh chép truyện. Châu Chân Đăng ở vùng Lâm Thao, Phú Thọ ngày nay.
+@ nhasu, phat
+
+# 1114 | 甲午五年〈宋政和四年〉 | Giáp Ngọ, năm thứ năm〔Tống Chính Hòa năm thứ tư〕
+C> 春，瑞雪降。
+= Mùa xuân, tuyết lành rơi.
+@ diem, thientai
+
+# 1115 | 乙未六年〈宋政和五年〉 | Ất Mùi, năm thứ sáu〔Tống Chính Hòa năm thứ năm〕
+C> 春正月，封蘭英、欽天、震寳三皇后，三十六宫人。時帝無嗣，故多立皇后及宫人，設醮以禱之。太后構興佛寺，前後該百餘所。〈世傳后追悔上陽及其侍女之非辜，多起仸寺，爲之懺雪。〉
+= Mùa xuân, tháng giêng, phong ba hoàng hậu Lan Anh, Khâm Thiên, Chấn Bảo và ba mươi sáu cung nhân. Bấy giờ vua không có con nối, cho nên lập nhiều hoàng hậu và cung nhân, lại lập đàn chay để cầu. Thái hậu dựng chùa thờ Phật, trước sau hơn một trăm ngôi.〔Đời truyền rằng thái hậu hối hận về việc thái hậu Thượng Dương cùng các thị nữ chết oan, nên dựng nhiều chùa Phật để sám hối rửa oan cho họ.〕
+* Chuyện thái hậu Thượng Dương xem ở năm 1073.
+@ nhasu, phat, xay
+
+# 1116 | 丙申七年〈宋政和六年〉 | Bính Thân, năm thứ bảy〔Tống Chính Hòa năm thứ sáu〕
+C> 夏六月，僧徐道行尸觧於石室山寺。〈石室，縣名，即今之寕山縣，名仸跡山，乃徐道行來逰時，見山洞中素石有人足跡，道行以其足跡印之符合。俗傳道行尸觧。〉先是，崇賢侯夫人杜氏懷娠，至是產難。侯追念道行前日之言，使人馳報。道行即易服澡身，入巖中尸觧而逝。夫人尋生得男，即陽煥也。鄕人以其異，納尸龕中奉事之。今仸跡山是其處也。每歲春三月七日，士女會于寺，爲一方勝逰，後人訛以爲僧忌日。〈其尸至明永樂年間，爲明人所焚，鄕人再塑像，事之如初，今存。〉
+= Mùa hạ, tháng sáu, nhà sư Từ Đạo Hạnh trút xác ở chùa núi Thạch Thất.〔Thạch Thất là tên huyện, tức huyện Ninh Sơn ngày nay. Núi tên là Phật Tích, vì khi Từ Đạo Hạnh đến chơi, thấy trên phiến đá trắng trong hang núi có vết chân người, Đạo Hạnh lấy chân mình ướm vào thì vừa khớp. Tục truyền Đạo Hạnh trút xác ở đó.〕Trước đó, phu nhân của Sùng Hiền hầu là Đỗ thị có thai, đến đây khó đẻ. Hầu nhớ lời Đạo Hạnh dặn hôm trước, sai người phi ngựa đến báo. Đạo Hạnh liền thay áo, tắm rửa, vào trong hang núi trút xác mà mất. Phu nhân bèn sinh được con trai, tức là Dương Hoán. Người làng cho là lạ, để xác vào khám mà thờ. Nay núi Phật Tích chính là nơi ấy. Hằng năm, mồng bảy tháng ba mùa xuân, trai gái họp ở chùa, thành một hội vui của cả vùng. Người sau lầm tưởng đó là ngày giỗ nhà sư.〔Xác ấy đến khoảng niên hiệu Vĩnh Lạc nhà Minh bị người Minh đốt mất, người làng lại đắp tượng thờ như cũ, nay vẫn còn.〕
+* Chùa núi Phật Tích nay là chùa Thầy, Hà Nội; hội chùa Thầy vẫn mở vào mồng bảy tháng ba. Trút xác (thi giải): lìa bỏ thân xác mà đi, cách nói của đạo gia.
+@ phat, diem, nhasu
+
+# 1117 | 丁酉八年〈宋政和七年〉 | Đinh Dậu, năm thứ tám〔Tống Chính Hòa năm thứ bảy〕
+C> 春正月，延成侯〈缺名〉卒。詔罷藏鬮戲及開賀執卓，仍發御府金銀錢帛厚賻之。
+= Mùa xuân, tháng giêng, Diên Thành hầu〔khuyết tên〕mất. Xuống chiếu bỏ trò tàng câu và tiệc chúc mừng, lại lấy vàng bạc tiền lụa trong kho vua phúng viếng rất hậu.
+* Tàng câu: trò giấu vật nhỏ trong tay cho người khác đoán.
+@ nhasu, tien
+
+C> 是月，守太堂人献白鹿。
+= Tháng ấy, người coi nhà Thái đường dâng hươu trắng.
+@ diem
+
+C> 甘蔗甲人献玄鹿。
+= Người giáp Cam Giá dâng hươu đen.
+@ diem
+
+C> 二月，申明盗殺牛令。皇太后曰：「比者京城鄕邑人多迯亡，以盗牛爲業，百姓窮窘，數家共耕一牛。昨嘗以爲言，國家已有禁令。今之殺牛有甚往時。」帝於是詔諸盗殺牛，杖八十，徒犒甲，其妻杖八十，徒桑室婦，并償其牛，鄰家不告者，杖八十。
+= Tháng hai, nhắc lại rõ lệnh cấm trộm giết trâu. Hoàng thái hậu nói: "Gần đây người ở kinh thành và làng ấp nhiều kẻ trốn đi lấy việc trộm trâu làm nghề, trăm họ cùng quẫn, mấy nhà phải cày chung một con trâu. Trước đây ta từng đem việc ấy ra nói, nhà nước đã có lệnh cấm. Nay việc giết trâu lại quá hơn trước." Vua bèn xuống chiếu: kẻ nào trộm giết trâu thì phạt đánh tám mươi trượng, đồ làm khao giáp; vợ kẻ ấy phạt tám mươi trượng, đồ làm tang thất phụ, và phải đền trâu; láng giềng không tố cáo thì phạt tám mươi trượng.
+* Khao giáp: người bị đồ phải phục dịch trong quân. Tang thất phụ: người đàn bà bị đồ làm việc ở nhà nuôi tằm.
+@ luat
+
+C> 三月丙辰，帝幸章山，慶成萬豊成善寳㙮。有黃龍見。
+= Tháng ba, ngày Bính Thìn, vua đến núi Chương, mở hội khánh thành bảo tháp Vạn Phong Thành Thiện. Có rồng vàng hiện.
+* Núi Chương Sơn nay thuộc Ý Yên, Nam Định, dấu nền tháp vẫn còn.
+@ phat, xay, diem
+
+C> 又幸應豊〈今義興〉行宫，省耕公田。
+= Vua lại đến hành cung Ứng Phong〔nay là Nghĩa Hưng〕, xem cày ruộng công.
+@ nhasu
+
+C> 夏五月，員外郎吳詔献夏田禾一莖九穗。
+= Mùa hạ, tháng năm, Viên ngoại lang Ngô Chiếu dâng cây lúa chiêm một thân chín bông.
+@ diem
+
+C> 駙馬郎楊景通献白鹿。
+= Phò mã lang Dương Cảnh Thông dâng hươu trắng.
+@ diem
+
+C> 司農州首領何永禄献赤馬，生距。
+= Thủ lĩnh châu Tư Nông là Hà Vĩnh Lộc dâng ngựa đỏ mọc cựa.
+@ diem
+
+C> 𩆍〈音岑〉作火頭黎兵、曹兒並献白鹿。直邪甲人献白麞。
+= Hỏa đầu ở Sầm〔chữ này đọc là "sầm"〕Tác là Lê Binh và Tào Nhi đều dâng hươu trắng. Người giáp Trực Tà dâng hoẵng trắng.
+* Chưa rõ Sầm Tác là tên sở hay tên đất.
+@ diem
+
+C> 六月，帝幸應豊行宫省耕。不雨，禱於行宫。
+= Tháng sáu, vua đến hành cung Ứng Phong xem cày cấy. Trời không mưa, cầu đảo ở hành cung.
+@ thientai, nhasu
+
+C> 黃龍見于洞靈祈禱寳臺。
+= Rồng vàng hiện ở đài báu Động Linh, nơi cầu đảo.
+@ diem
+
+C> 忠義侯〈缺名〉卒。
+= Trung Nghĩa hầu〔khuyết tên〕mất.
+@ nhasu
+
+C> 秋七月二十五日，倚蘭皇太后崩，火塟，仍以侍女三人殉。上尊諡曰扶聖靈仁皇太后。
+= Mùa thu, ngày hai mươi lăm tháng bảy, hoàng thái hậu Ỷ Lan băng, hỏa táng, lại cho ba người thị nữ chết theo. Dâng thụy hiệu là Phù Thánh Linh Nhân hoàng thái hậu.
+@ nhasu, phat
+
+L> 史臣吳士連曰：火塟佛教也。殉塟秦俗也。仁宗皆行之，或者承太后之遺命歟。
+= Hỏa táng là theo đạo Phật, bắt người chết theo là tục nhà Tần. Nhân Tông làm cả hai việc ấy, có lẽ là vâng lời dặn lại của thái hậu chăng?
+
+C> 秋八月，塟靈仁皇太后于天德府壽陵。
+= Mùa thu, tháng tám, chôn Linh Nhân hoàng thái hậu ở Thọ Lăng, phủ Thiên Đức.
+* Phủ Thiên Đức ở vùng Từ Sơn, Bắc Ninh, quê nhà Lý.
+@ nhasu
+
+C> 冬十月，帝幸啓瑞行宫省歛。是夜月重輪。求宗室子育于宫中。下詔曰：「朕臨兆民，久無後嗣，天下重噐，伊誰可傳，宜育崇賢、成慶、成廣、成昭、成興侯之子，擇其善者立之。」時崇賢侯子陽煥年方二歲，而聰敏。上深愛之，遂立爲皇太子。
+= Mùa đông, tháng mười, vua đến hành cung Khải Thụy xem gặt. Đêm ấy mặt trăng có hai quầng. Tìm con trong tông thất đem nuôi trong cung. Xuống chiếu rằng: "Trẫm trị muôn dân mà lâu nay không có con nối, ngôi báu của thiên hạ biết truyền cho ai? Nên nuôi con của các hầu Sùng Hiền, Thành Khánh, Thành Quảng, Thành Chiêu, Thành Hưng, chọn người nào tốt thì lập." Bấy giờ con của Sùng Hiền hầu là Dương Hoán mới hai tuổi mà thông minh nhanh nhẹn. Vua rất yêu, bèn lập làm hoàng thái tử.
+@ nhasu, diem
+
+C> 占城献金花三朶。
+= Chiêm Thành dâng ba đóa hoa vàng.
+@ banggiao
+
+# 1118 | 戊戌九年〈宋重和元年〉 | Mậu Tuất, năm thứ chín〔Tống Trùng Hòa năm thứ nhất〕
+C> 春正月，詔選民兵黃男。
+= Mùa xuân, tháng giêng, xuống chiếu tuyển hoàng nam làm dân binh.
+* Hoàng nam: con trai đến tuổi ghi sổ, thường là mười tám tuổi.
+@ chien, luat
+
+C> 二月，真臘國使朝見。設春筵宴禮，及慶成七寳㙮會。詔有司僃儀仗于靈光殿，偕引使觀之。
+= Tháng hai, sứ nước Chân Lạp vào chầu. Đặt lễ yến tiệc mùa xuân và mở hội khánh thành tháp Thất Bảo. Xuống chiếu cho quan coi việc bày nghi trượng ở điện Linh Quang, dẫn sứ giả cùng xem.
+@ banggiao, phat, xay
+
+C> 三月，以大黄男壮勇者充玉階、興聖都及御龍兵三百五十人。
+= Tháng ba, lấy những đại hoàng nam khỏe mạnh dũng cảm sung vào đô Ngọc Giai, đô Hưng Thánh và quân Ngự Long, ba trăm năm mươi người.
+* Đại hoàng nam: trai tráng từ hai mươi tuổi. Đô là một đơn vị quân.
+@ chien
+
+C> 户部左侍郎李秀蠲卒。
+= Tả thị lang bộ Hộ là Lý Tú Quyên mất.
+@ nhasu
+
+C> 夏五月，貶禮部右侍郎黎伯玉爲内人書家。
+= Mùa hạ, tháng năm, giáng Hữu thị lang bộ Lễ là Lê Bá Ngọc làm Nội nhân thư gia.
+@ luat, nhasu
+
+C> 旱，祈禱得雨。
+= Hạn hán, cầu đảo được mưa.
+@ thientai
+
+C> 秋七月中元節，罷執卓，以遇靈仁太后盂蘭盆日故也。
+= Mùa thu, tháng bảy, tết Trung nguyên, bỏ việc bày tiệc, vì gặp ngày lễ Vu Lan bồn của Linh Nhân thái hậu.
+@ nhasu, phat
+
+C> 占城來貢。九月辛巳，設慶成勝嚴聖壽寺千佛會，使占城使觀之。
+= Chiêm Thành sang cống. Tháng chín, ngày Tân Tỵ, mở hội Nghìn Phật mừng khánh thành chùa Thắng Nghiêm Thánh Thọ, cho sứ Chiêm Thành xem.
+@ banggiao, phat, xay
+
+C> 丙戌，帝御靈光殿，觀競舟，設秋筵宴禮。
+= Ngày Bính Tuất, vua ngự điện Linh Quang xem đua thuyền, đặt lễ yến tiệc mùa thu.
+@ nhasu
+
+C> 冬十一月，遣員外郎阮伯度、李寳臣遺白黒犀二及馴象三于宋。
+= Mùa đông, tháng mười một, sai Viên ngoại lang Nguyễn Bá Độ và Lý Bảo Thần đem biếu nước Tống hai con tê trắng, đen và ba con voi thuần.
+@ banggiao
+
+C> 是歲，甘露降，帝手書天下太平聖躬萬歲八字于碑，命工鐫之。
+= Năm ấy móc ngọt sa. Vua tự tay viết tám chữ "Thiên hạ thái bình, thánh cung vạn tuế" lên bia, sai thợ khắc.
+@ diem, nhasu
+
+C> 禁京城内外，諸人家奴僕不得刺墨、胷脚，如禁軍樣，及刺龍文於身上，犯者沒官。
+= Cấm nô bộc của các nhà trong ngoài kinh thành không được xăm mực vào ngực, vào chân như kiểu cấm quân, và không được xăm hình rồng trên người. Kẻ nào phạm thì sung làm nô của quan.
+@ luat
+
+# 1119 | 己亥十年〈宋宣和元年〉 | Kỷ Hợi, năm thứ mười〔Tống Tuyên Hòa năm thứ nhất〕
+C> 春正月，帝幸快場捕白象。
+= Mùa xuân, tháng giêng, vua đến Khoái Trường bắt voi trắng.
+@ nhasu, diem
+
+C> 夏四月，都曹潘田献白鹿。
+= Mùa hạ, tháng tư, Đô tào Phan Điền dâng hươu trắng.
+@ diem
+
+C> 五月，設慶成浄慮寺會。
+= Tháng năm, mở hội khánh thành chùa Tịnh Lự.
+@ phat, xay
+
+C> 龍見于京師茶肆。
+= Rồng hiện ở quán trà trong kinh sư.
+@ diem
+
+C> 秋七月，造景興、清瀾二舟。詔諸軍造戰艦、治兵甲，欲親征麻沙洞也。
+= Mùa thu, tháng bảy, đóng hai thuyền Cảnh Hưng và Thanh Lan. Xuống chiếu cho các quân đóng thuyền chiến, sửa binh khí áo giáp, vì muốn thân đi đánh động Ma Sa.
+@ chien, xay
+
+C> 八月甲申，帝御靈光殿觀競舟。設秋筵宴禮。此後每歲八月競舟設宴，以爲常。
+= Tháng tám, ngày Giáp Thân, vua ngự điện Linh Quang xem đua thuyền, đặt lễ yến tiệc mùa thu. Từ đó hằng năm tháng tám đua thuyền, bày tiệc, lấy làm lệ thường.
+@ nhasu
+
+C> 冬十月，閲武捷、羽林等六兵曹之壯勇者，爲玉階、興聖、捧日、廣成、武都火頭。其下等爲玉階、興聖、捧日、廣成、武都、御龍兵。
+= Mùa đông, tháng mười, duyệt những người khỏe mạnh dũng cảm trong sáu binh tào như Vũ Tiệp, Vũ Lâm, cho làm hỏa đầu các đô Ngọc Giai, Hưng Thánh, Phủng Nhật, Quảng Thành, Vũ Đô. Hạng dưới thì làm lính các đô Ngọc Giai, Hưng Thánh, Phủng Nhật, Quảng Thành, Vũ Đô và Ngự Long.
+@ chien
+
+C> 會天下軍人盟于龍墀。詔曰：「朕膺一祖二宗之業，奄有蒼生，視四海兆姓之民，均如赤子，致異域懷仁而欵附，殊方慕義以來賔。且麻沙洞丁生於吾之境土，而麻沙洞長世作予之藩臣。蠢爾庸酋，忽負先臣之約，忘其歲貢，乃缺故典之常。朕每思之，事非得已，其以今日，朕自將討之。咨爾将帥六軍，各盡汝心，咸聽朕命。」乃頒噐械授將士。帝御景興舟，發自千秋步，旌旗蔽日，劎㦸攅霜，虎賁皷譟，士氣百倍。是日黃龍見飛逐舟。行次龍水峽。成慶侯献六眸龜，胷上有王字。花浪又漲。帝自將擊麻沙洞，破之。俘其洞長魏滂等數百人，獲金幣牛羊不可勝數。命偏将入沿邊諸洞招諭逃亡，使各㱕業。
+= Họp quân sĩ cả nước ăn thề ở Long Trì. Xuống chiếu rằng: "Trẫm nhận cơ nghiệp của một tổ hai tông, trị vì muôn dân, coi trăm họ bốn biển đều như con đỏ, khiến cho cõi lạ mến đức nhân mà quy phục, phương xa mộ nghĩa mà lại chầu. Vả lại đinh tráng động Ma Sa sinh trên đất đai của ta, mà động trưởng Ma Sa đời đời làm bề tôi phên giậu của ta. Thế mà tên tù trưởng hèn ngu kia bỗng phụ lời ước của cha ông, quên việc cống hằng năm, bỏ thiếu lệ thường của điển cũ. Trẫm mỗi khi nghĩ đến, thật là việc bất đắc dĩ, vậy hôm nay trẫm tự làm tướng đi đánh. Hỡi các tướng soái và sáu quân, mỗi người hãy hết lòng, đều nghe theo mệnh trẫm." Bèn ban khí giới cho tướng sĩ. Vua ngự thuyền Cảnh Hưng, xuất phát từ bến Thiên Thu, cờ xí rợp trời, gươm kích tua tủa như sương, quân hổ bôn đánh trống reo hò, khí thế quân sĩ tăng gấp trăm. Ngày hôm ấy rồng vàng hiện, bay theo thuyền. Đi đến kẽm Long Thủy, Thành Khánh hầu dâng con rùa mắt có sáu con ngươi, trên ngực có chữ "vương". Nước sông lại dâng cao. Vua tự làm tướng đánh động Ma Sa, phá được, bắt động trưởng là Ngụy Bàng cùng mấy trăm người, lấy được vàng lụa, trâu dê không kể xiết. Sai các tướng phó vào các động ven biên giới dụ những người trốn tránh, cho ai nấy về làm ăn.
+* Động Ma Sa có lẽ ở vùng Đà Bắc, Hòa Bình ngày nay. Hổ bôn: quân dũng sĩ hầu cận vua.
+@ chien, diem
+
+C> 十二月朔，㱕自麻沙洞，献魏滂于太廟。大饗將士，頒賜錢帛有差。
+= Tháng chạp, ngày mồng một, từ động Ma Sa trở về, dâng Ngụy Bàng ở Thái Miếu. Mở tiệc lớn khao tướng sĩ, ban thưởng tiền lụa theo thứ bậc.
+@ chien, tien
+
+# 1120 | 庚子天符睿武元年〈宋宣和二年〉 | Canh Tý, Thiên Phù Duệ Vũ năm thứ nhất〔Tống Tuyên Hòa năm thứ hai〕
+C> 春正月朔，群臣上表勸加上尊號，仍請改元。允之。
+= Mùa xuân, tháng giêng, ngày mồng một, bầy tôi dâng biểu xin thêm tôn hiệu, lại xin đổi niên hiệu. Vua bằng lòng.
+@ nhasu
+
+C> 二月，設廣照燈會。
+= Tháng hai, mở hội đèn Quảng Chiếu.
+@ phat, nhasu
+
+C> 三月，真臘國來貢。
+= Tháng ba, nước Chân Lạp sang cống.
+@ banggiao
+
+C> 夏六月，漆作甲主都鄧安献白雀。
+= Mùa hạ, tháng sáu, chủ đô giáp Tất Tác là Đặng An dâng chim sẻ trắng.
+* Tất Tác: sở làm đồ sơn.
+@ diem
+
+C> 秋九月，黄龍見。
+= Mùa thu, tháng chín, rồng vàng hiện.
+@ diem
+
+C> 占城來貢。
+= Chiêm Thành sang cống.
+@ banggiao
+
+C> 大熟。
+= Được mùa to.
+
+C> 冬十月，築眾僊臺。
+= Mùa đông, tháng mười, đắp đài Chúng Tiên.
+@ xay
+
+C> 十二月，以内人書家潘景、牟俞都爲内常侍。
+= Tháng chạp, cho Nội nhân thư gia Phan Cảnh và Mâu Du Đô làm Nội thường thị.
+@ nhasu
+
+# 1121 | 辛丑二年〈宋宣和三年〉 | Tân Sửu, năm thứ hai〔Tống Tuyên Hòa năm thứ ba〕
+C> 春三月，僧王愛献檳榔一本七莖。太史陳度上言此物不足爲瑞，罷之。設慶成寳天寺重明殿會。
+= Mùa xuân, tháng ba, nhà sư Vương Ái dâng cây cau một gốc bảy thân. Thái sử Trần Độ tâu rằng vật ấy không đáng gọi là điềm lành, bèn thôi. Mở hội khánh thành điện Trùng Minh ở chùa Bảo Thiên.
+@ diem, phat, xay
+
+C> 夏五月，大水溢大興門外。
+= Mùa hạ, tháng năm, nước lớn tràn đến ngoài cửa Đại Hưng.
+* Cửa Đại Hưng là cửa nam của hoàng thành Thăng Long.
+@ thientai
+
+C> 秋七月，紫草藩人何午献白麞。
+= Mùa thu, tháng bảy, người phiên Tử Thảo là Hà Ngọ dâng hoẵng trắng.
+@ diem
+
+C> 造廣教寺。
+= Dựng chùa Quảng Giáo.
+@ phat, xay
+
+C> 大蝗。
+= Nạn châu chấu lớn.
+@ thientai
+
+C> 冬十月，復以黎伯玉爲内常侍。
+= Mùa đông, tháng mười, lại cho Lê Bá Ngọc làm Nội thường thị.
+@ nhasu
+
+# 1122 | 壬寅三年〈宋宣和四年〉 | Nhâm Dần, năm thứ ba〔Tống Tuyên Hòa năm thứ tư〕
+C> 春二月，僧楊須献白碧玉一玨〈雙玉曰玨〉。
+= Mùa xuân, tháng hai, nhà sư Dương Tu dâng một đôi ngọc bích trắng〔hai viên ngọc gọi là "giác"〕.
+@ diem
+
+C> 三月戊寅，設慶成隊山崇善延齡寳㙮會。
+= Tháng ba, ngày Mậu Dần, mở hội khánh thành bảo tháp Sùng Thiện Diên Linh ở núi Đọi.
+* Núi Đọi ở Duy Tiên, Hà Nam. Bia Sùng Thiện Diên Linh dựng năm 1121 nay còn ở chùa Long Đọi Sơn.
+@ phat, xay
+
+C> 禁諸人不得以竹木杖及利噐相毆。
+= Cấm mọi người không được dùng gậy tre, gậy gỗ và đồ sắc nhọn đánh nhau.
+@ luat
+
+C> 夏四月，以李奉等二十人爲獄吏，按民間詞訟。
+= Mùa hạ, tháng tư, cho bọn Lý Phụng hai mươi người làm ngục lại, xét việc kiện tụng của dân gian.
+@ luat
+
+C> 五月，交甲管范波司献白鹿。
+= Tháng năm, quản giáp Giao là Phạm Ba Tư dâng hươu trắng.
+@ diem
+
+C> 秋八月己亥，帝御靈光殿觀競舟。
+= Mùa thu, tháng tám, ngày Kỷ Hợi, vua ngự điện Linh Quang xem đua thuyền.
+@ nhasu
+
+C> 初制銀纓引鹵簿。
+= Bắt đầu đặt giải bạc dẫn đầu đội nghi vệ của vua.
+@ nhasu
+
+C> 丁未，員外郎李元献檳榔珠一顆。詔却之。
+= Ngày Đinh Mùi, Viên ngoại lang Lý Nguyên dâng một viên ngọc trong quả cau. Xuống chiếu trả lại.
+@ diem
+
+C> 冬十二月，遣員外郎丁慶安、袁士明遺馴象于宋。時袁士明有故不遷官，賜其子崇爲奉信郎。
+= Mùa đông, tháng chạp, sai Viên ngoại lang Đinh Khánh An và Viên Sĩ Minh đem voi thuần biếu nước Tống. Bấy giờ Viên Sĩ Minh có việc nên không được thăng quan, bèn cho con ông là Sùng làm Phụng tín lang.
+@ banggiao, nhasu
+
+C> 是歲，詔諸收捕盗賊逃亡，而爲世家所奪者，世家與迯亡同罪。收捕吏輙停留在家，不經官者，杖八十。
+= Năm ấy, xuống chiếu: người nào đi bắt trộm cướp trốn tránh mà bị nhà thế gia cướp mất thì nhà thế gia ấy chịu cùng tội với kẻ trốn; người đi bắt mà tự ý giữ kẻ trốn ở nhà mình, không trình quan, thì phạt tám mươi trượng.
+@ luat
+
+# 1123 | 癸卯四年〈宋宣和五年〉 | Quý Mão, năm thứ tư〔Tống Tuyên Hòa năm thứ năm〕
+C> 春正月二十五日，誕聖節。初造推輪舞舍，令宫女舞其上以献觴。
+= Mùa xuân, ngày hai mươi lăm tháng giêng, tiết sinh nhật vua. Bắt đầu làm nhà múa đẩy bằng bánh xe, sai cung nữ múa ở trên để dâng rượu.
+@ nhasu
+
+C> 二月，設春筵宴禮于崇淵殿。
+= Tháng hai, đặt lễ yến tiệc mùa xuân ở điện Sùng Uyên.
+@ nhasu
+
+C> 初作曲柄雨盖。
+= Bắt đầu làm lọng che mưa cán cong.
+@ nhasu
+
+C> 壬寅，帝幸龍水海捕象。
+= Ngày Nhâm Dần, vua đến Long Thủy Hải bắt voi.
+* Bản in năm 1885 ghi ngày Nhâm Thân; tháng hai năm ấy không có ngày Nhâm Thân đứng trước ngày Đinh Mùi, nên giữ chữ Nhâm Dần của Wikisource.
+@ nhasu
+
+C> 丁未，設慶成奉慈寺會。丙辰還京師。
+= Ngày Đinh Mùi, mở hội khánh thành chùa Phụng Từ. Ngày Bính Thìn, vua về kinh sư.
+@ phat, xay
+
+C> 三月辛巳，設慶成僊逰廣孝寺會。追薦聖宗及上陽皇太后。
+= Tháng ba, ngày Tân Tỵ, mở hội khánh thành chùa Quảng Hiếu ở Tiên Du, làm lễ cầu siêu cho Thánh Tông và hoàng thái hậu Thượng Dương.
+@ phat, xay, nhasu
+
+C> 夏四月甲申，真臘國五人來附。
+= Mùa hạ, tháng tư, ngày Giáp Thân, năm người nước Chân Lạp đến quy phụ.
+@ banggiao
+
+C> 禁宰牛。詔曰：「牛者稼穡之所重，利人不少。今後三家爲一保，不得殺而食之，違者寘之刑憲。」
+= Cấm mổ trâu. Xuống chiếu rằng: "Trâu là vật quan trọng cho việc cày cấy, làm lợi cho người không ít. Từ nay về sau, ba nhà làm một bảo, không được giết trâu ăn thịt, ai làm trái thì trị theo hình luật."
+@ luat
+
+C> 秋七月，真臘國來貢。
+= Mùa thu, tháng bảy, nước Chân Lạp sang cống.
+@ banggiao
+
+C> 八月朔，帝御天安殿頒賜群臣秋衣。
+= Tháng tám, ngày mồng một, vua ngự điện Thiên An, ban áo mùa thu cho bầy tôi.
+@ nhasu, tien
+
+C> 帝御靈光殿觀競舟。是夜，帝御崇淵殿，設金盖宴禮。
+= Vua ngự điện Linh Quang xem đua thuyền. Đêm ấy vua ngự điện Sùng Uyên, đặt lễ yến tiệc lọng vàng.
+@ nhasu
+
+C> 冬十月，帝幸應豊行宫省歛。是行，造飛橋過波剌江。
+= Mùa đông, tháng mười, vua đến hành cung Ứng Phong xem gặt. Chuyến đi này làm cầu cong bắc qua sông Ba Lạt.
+@ nhasu, xay
+
+C> 十一月，還京師。儒、道、釋並献賀詩。
+= Tháng mười một, vua về kinh sư. Các nhà Nho, Đạo, Phật đều dâng thơ mừng.
+@ nhasu, phat
+
+C> 築紫霄臺。
+= Đắp đài Tử Tiêu.
+@ xay
+
+C> 是歲大熟。
+= Năm ấy được mùa to.
+
+# 1124 | 甲辰五年〈宋宣和六年〉 | Giáp Thìn, năm thứ năm〔Tống Tuyên Hòa năm thứ sáu〕
+C> 春正月，姚索献白雀。
+= Mùa xuân, tháng giêng, Diêu Tác dâng chim sẻ trắng.
+@ diem
+
+C> 閏月，造祥光舟，其制两腹。
+= Tháng nhuận, đóng thuyền Tường Quang, kiểu hai lòng.
+@ xay
+
+C> 帝幸應豊行宮省耕。帝御行宫，占城國人具翁及其從弟三人來朝。
+= Vua đến hành cung Ứng Phong xem cày cấy. Vua ngự ở hành cung, người nước Chiêm Thành là Cụ Ông và ba người em họ đến chầu.
+@ nhasu, banggiao
+
+C> 二月，帝還京師。
+= Tháng hai, vua về kinh sư.
+@ nhasu
+
+C> 夏四月，真臘國金丁阿傳及家僮四人來附。
+= Mùa hạ, tháng tư, Kim Đinh A Truyền người nước Chân Lạp cùng bốn người gia đồng đến quy phụ.
+@ banggiao
+
+C> 廣源首領楊嗣興献白鹿。
+= Thủ lĩnh Quảng Nguyên là Dương Tự Hưng dâng hươu trắng.
+@ diem
+
+C> 造護聖寺。
+= Dựng chùa Hộ Thánh.
+@ phat, xay
+
+C> 五月，占城國人波司、蒲陀羅等三十人來附。
+= Tháng năm, bọn Ba Tư, Bồ Đà La người nước Chiêm Thành ba mươi người đến quy phụ.
+@ banggiao
+
+C> 秋七月，旱，祈雨。
+= Mùa thu, tháng bảy, hạn hán, cầu mưa.
+@ thientai
+
+C> 内作監甲主都蘇翁献六眸龜，胷上有善帝二字。
+= Chủ đô giáp ở Nội tác giám là Tô Ông dâng con rùa mắt có sáu con ngươi, trên ngực có hai chữ "Thiện Đế".
+* Nội tác giám: sở làm đồ dùng trong cung.
+@ diem
+
+C> 九月，成慶侯〈缺名〉卒。
+= Tháng chín, Thành Khánh hầu〔khuyết tên〕mất.
+@ nhasu
+
+C> 冬十月，築鬱羅臺。
+= Mùa đông, tháng mười, đắp đài Uất La.
+@ xay
+
+C> 十一月，玉階都李號献金䱓魚。
+= Tháng mười một, Lý Hiệu ở đô Ngọc Giai dâng cá diêu vàng.
+@ diem
+
+C> 十二月，成慶侯夫人何氏飲酖殉死。
+= Tháng chạp, phu nhân của Thành Khánh hầu là Hà thị uống thuốc độc chết theo chồng.
+@ nhasu
+
+L> 史臣吳士連曰：婦人從一而終，非謂殉也。何氏徑情直行，至飲酖殉死，雖云過矣，然於人所難而易之，亦難能也。抑成慶侯至是始塟而殉之耶。
+= Đàn bà theo một chồng đến trọn đời, không có nghĩa là phải chết theo. Hà thị cứ theo tình mà làm thẳng, đến nỗi uống thuốc độc chết theo chồng, tuy là quá đáng, nhưng việc người ta cho là khó mà bà lấy làm dễ, cũng là điều khó làm được. Hay là Thành Khánh hầu đến lúc này mới chôn nên bà chết theo chăng?
+
+C> 復以内常侍黎伯玉爲禮部侍郎。
+= Lại cho Nội thường thị Lê Bá Ngọc làm Thị lang bộ Lễ.
+@ nhasu
+
+C> 廣源州小首領莫賢及其部黨出亡宋邕州界貢洞。
+= Tiểu thủ lĩnh châu Quảng Nguyên là Mạc Hiền cùng bè đảng trốn sang động Cống, địa giới Ung Châu nước Tống.
+@ chien, banggiao
+
+# 1125 | 乙巳六年〈宋宣和七年〉 | Ất Tỵ, năm thứ sáu〔Tống Tuyên Hòa năm thứ bảy〕
+C> 春正月，以内常侍牟俞都爲中書丞。
+= Mùa xuân, tháng giêng, cho Nội thường thị Mâu Du Đô làm Trung thư thừa.
+@ nhasu
+
+C> 邕州執莫賢等，請差人就江南交付。帝遣守富良府中書李献往江南，領還京師。流莫賢于乂安州，妻子並沒官。
+= Ung Châu bắt được bọn Mạc Hiền, xin sai người đến Giang Nam giao trả. Vua sai quan coi phủ Phú Lương là Trung thư Lý Hiến sang Giang Nam nhận đem về kinh sư. Đày Mạc Hiền vào châu Nghệ An, vợ con đều sung làm nô của quan.
+* Giang Nam ở đây là một trại của nước Tống ở vùng giáp giới, không phải miền Giang Nam bên sông Trường Giang.
+@ banggiao, luat
+
+C> 紙作藩上献檳榔珠，詔却之。
+= Phiên Chỉ Tác dâng ngọc trong quả cau, xuống chiếu trả lại.
+@ diem
+
+C> 慶成崇陽殿，設宴三日夜。
+= Khánh thành điện Sùng Dương, bày tiệc ba ngày đêm.
+@ xay
+
+C> 夏四月，帝幸應豊行宫省耕。
+= Mùa hạ, tháng tư, vua đến hành cung Ứng Phong xem cày cấy.
+@ nhasu
+
+C> 六月，帝自應豊行宫幸蒞仁行宫，入内常侍中丞牟俞都奉㫖宣示内外臣僚，曰黄龍見于行宫之秘殿，惟宫女宦官見之。
+= Tháng sáu, vua từ hành cung Ứng Phong đến hành cung Lỵ Nhân. Nhập nội thường thị trung thừa Mâu Du Đô vâng chỉ báo cho bầy tôi trong ngoài rằng rồng vàng hiện ở mật điện trong hành cung, chỉ có cung nữ và hoạn quan trông thấy.
+* Lỵ Nhân nay là Lý Nhân, Hà Nam.
+@ diem, nhasu
+
+C> 冬十月，帝御應豊行宫省歛。
+= Mùa đông, tháng mười, vua ngự hành cung Ứng Phong xem gặt.
+@ nhasu
+
+C> 十一月，遣入内禮部侍郎黎伯玉討廣源州儂瓊、莫七人等。将行，伯玉會軍盟于大興門外，宣軍令。
+= Tháng mười một, sai Nhập nội Thị lang bộ Lễ Lê Bá Ngọc đi đánh bọn Nùng Quỳnh, Mạc Thất Nhân ở châu Quảng Nguyên. Sắp đi, Bá Ngọc họp quân ăn thề ở ngoài cửa Đại Hưng, tuyên đọc quân lệnh.
+@ chien
+
+C> 黄龍見于洞雲祈壽寳臺。
+= Rồng vàng hiện ở đài báu Động Vân, nơi cầu thọ.
+@ diem
+
+C> 詔凣敺人死者，杖一百，刺靣五十字，徒犒甲。
+= Xuống chiếu: phàm kẻ đánh chết người thì phạt một trăm trượng, thích năm mươi chữ vào mặt, đồ làm khao giáp.
+@ luat
+
+# 1126 | 丙午七年〈宋欽宗恒靖康元年〉 | Bính Ngọ, năm thứ bảy〔Tống Khâm Tông tên là Hằng, Tĩnh Khang năm thứ nhất〕
+C> 春正月，設廣照燈會七日夜。赦都護府罪人。
+= Mùa xuân, tháng giêng, mở hội đèn Quảng Chiếu bảy ngày đêm. Tha người có tội ở phủ Đô hộ.
+* Phủ Đô hộ thời Lý là nơi xử án ở kinh thành.
+@ phat, luat
+
+C> 禁百姓春不得伐木。
+= Cấm trăm họ mùa xuân không được chặt cây.
+@ luat
+
+C> 二月朔，帝御天安殿觀王侯蹴毬。
+= Tháng hai, ngày mồng một, vua ngự điện Thiên An xem các vương hầu đá cầu.
+@ nhasu
+
+C> 三月，設慶賀五經禮于壽聖寺。
+= Tháng ba, đặt lễ mừng Ngũ kinh ở chùa Thọ Thánh.
+@ phat, nhasu
+
+C> 夏五月壬戌，設仁王會于龍墀。是日黃龍見于永光殿。
+= Mùa hạ, tháng năm, ngày Nhâm Tuất, mở hội Nhân Vương ở Long Trì. Ngày hôm ấy rồng vàng hiện ở điện Vĩnh Quang.
+* Hội Nhân Vương: hội tụng kinh Nhân Vương cầu cho nước yên.
+@ phat, diem
+
+C> 秋七月，旱，自六月至是尤甚。
+= Mùa thu, tháng bảy, hạn hán, từ tháng sáu đến lúc này càng nặng.
+@ thientai
+
+C> 六眸龜見。
+= Rùa mắt có sáu con ngươi hiện.
+@ diem
+
+C> 滛雨，祈晴。
+= Mưa dầm, cầu tạnh.
+@ thientai
+
+C> 九月，占城來貢。設廣照燈會于龍墀，詔占城使臣觀之。
+= Tháng chín, Chiêm Thành sang cống. Mở hội đèn Quảng Chiếu ở Long Trì, xuống chiếu cho sứ thần Chiêm Thành xem.
+@ banggiao, phat
+
+C> 冬十一月，帝幸應豊行宫省歛。
+= Mùa đông, tháng mười một, vua đến hành cung Ứng Phong xem gặt.
+@ nhasu
+
+C> 閏月，遣令書家嚴常，御庫書家徐延遺馴象十及金銀犀兕于宋，謝擒莫賢也。常、延至桂府，見經畧司。謂常、延曰：「今年東京及湖南、鼎澧等處，並已調發兵馬討金人，未審㱕期何日。此間路地上傳馬，鋪丁在在更少，請使者領還禮物。」常、延乃還。其年金人粘罕、幹離不率眾圍宋汴京，虜宋帝徽宗、欽宗北㱕。宋國大亂。〈時金主窝闊台建國於漠北，建元天會。〉
+= Tháng nhuận, sai Lệnh thư gia Nghiêm Thường và Ngự khố thư gia Từ Diên đem mười con voi thuần cùng vàng bạc, sừng tê, sừng tê cái sang biếu nước Tống, tạ việc bắt được Mạc Hiền. Thường và Diên đến phủ Quế, vào gặp ty Kinh lược. Ty ấy bảo Thường và Diên rằng: "Năm nay Đông Kinh cùng các nơi Hồ Nam, Đỉnh, Lễ đều đã điều binh mã đi đánh người Kim, chưa biết ngày nào về. Ngựa trạm và phu trạm trên đường ở đây chỗ nào cũng thiếu, xin sứ giả nhận đem lễ vật về." Thường và Diên bèn về. Năm ấy người Kim là Niêm Hãn, Cán Ly Bất đem quân vây Biện Kinh nhà Tống, bắt vua Tống là Huy Tông và Khâm Tông đem về phương bắc. Nước Tống loạn to.〔Bấy giờ chúa Kim là Oa Khoát Đài dựng nước ở phía bắc sa mạc, đặt niên hiệu Thiên Hội.〕
+* Lời chú trong sách lầm: vua Kim đặt niên hiệu Thiên Hội là Kim Thái Tông; Oa Khoát Đài là vua Mông Cổ, sống sau đó một trăm năm.
+@ banggiao, chien
+
+# 1127 | 丁未天符慶壽元年〈宋靖康二年，五月以後高宗構建炎元年〉 | Đinh Mùi, Thiên Phù Khánh Thọ năm thứ nhất〔Tống Tĩnh Khang năm thứ hai; từ tháng năm về sau là Cao Tông tên là Cấu, Kiến Viêm năm thứ nhất〕
+C> 春正月，以御庫書家范信判清化府事。
+= Mùa xuân, tháng giêng, cho Ngự khố thư gia Phạm Tín làm Phán phủ sự phủ Thanh Hóa.
+@ nhasu
+
+C> 二月，群臣上尊號加寬慈聖壽四字。自正月至二月滛雨，命官祈晴。
+= Tháng hai, bầy tôi dâng thêm vào tôn hiệu bốn chữ "Khoan Từ Thánh Thọ". Từ tháng giêng đến tháng hai mưa dầm, sai quan cầu tạnh.
+@ nhasu, thientai
+
+C> 員外郎阮義長献三足六眸龜。
+= Viên ngoại lang Nguyễn Nghĩa Trường dâng con rùa ba chân, mắt có sáu con ngươi.
+@ diem
+
+C> 三月，農州首領楊彗進長壽生金二塊。
+= Tháng ba, thủ lĩnh châu Nông là Dương Tuệ dâng hai khối vàng sống trường thọ.
+* Vàng sống: vàng tự nhiên chưa luyện.
+@ diem, tien
+
+C> 夏四月，帝幸應豊行宫省歛。
+= Mùa hạ, tháng tư, vua đến hành cung Ứng Phong xem gặt.
+@ nhasu
+
+C> 雨榖。
+= Mưa ra thóc.
+@ diem
+
+C> 五月，僧高亭献白雀。
+= Tháng năm, nhà sư Cao Đình dâng chim sẻ trắng.
+@ diem
+
+C> 秋七月丁巳，慶成重興延壽寺。
+= Mùa thu, tháng bảy, ngày Đinh Tỵ, khánh thành chùa Trùng Hưng Diên Thọ.
+@ phat, xay
+
+C> 冬十一月，宋欽州送還廣源州叛黨莫七人等。
+= Mùa đông, tháng mười một, Khâm Châu nhà Tống trả lại bè đảng làm phản ở châu Quảng Nguyên là bọn Mạc Thất Nhân.
+@ banggiao
+
+C> 十二月，天狗星隕，有聲如雷。
+= Tháng chạp, sao Thiên Cẩu rơi, có tiếng như sấm.
+* Thiên Cẩu là tên xưa gọi sao băng lớn có tiếng nổ.
+@ diem
+
+C> 以延平公主嫁富良府首領楊嗣明。
+= Đem công chúa Diên Bình gả cho thủ lĩnh phủ Phú Lương là Dương Tự Minh.
+* Dương Tự Minh được thờ ở đền Đuổm, Thái Nguyên.
+@ nhasu
+
+C> 帝弗豫，召太尉劉慶覃授遺詔曰：「朕聞生物之動，無有不死。死者天地之大數，物理當然。而舉世之人，莫不榮生而恶死。厚塟以棄業，重服以損性，朕甚不取焉。予既寡德，無以安百姓，及至殂落，又使元元衰麻在身，晨昏臨哭，减其飲食，絶其祭祀，以重予過，天下其謂予何。朕悼早歲而嗣膺大寳，居王侯上，嚴恭寅畏。五十有六年，賴祖宗之靈，皇天孚佑，四海無虞，邊陲微警，死得列于先君之後，幸矣。何可興哀。朕自省歛以來，忽嬰弗豫，病既彌留，恐不及警誓言嗣。而太子陽煥年已周紀，多有大度，明允篤誠，忠肅恭懿，可依朕之舊典，即皇帝位。肆爾童孺，誕受厥命，繼體傳業，多大前功。仍仰爾臣庶一心弼亮。咨爾伯玉，實丈人噐，飭爾戈矛，預僃不虞，毋替厥命，朕之瞑目，無遺恨矣。丧則三日釋服，宜止哀傷，塟則依漢文儉約爲務，無别起墳陵，宜侍先帝之側。嗚呼，桑榆欲逝，寸晷難停，盖世氣辭，千年永訣。爾宜誠意，祗聽朕言，明吿王公，敷陳中外。」丁卯，帝崩于永光殿。
+= Vua không khỏe, gọi Thái úy Lưu Khánh Đàm vào trao di chiếu rằng: "Trẫm nghe rằng các loài sinh vật, không loài nào không chết. Chết là số lớn của trời đất, lẽ của muôn vật phải thế. Vậy mà người đời ai cũng thích sống mà ghét chết. Chôn cất hậu mà bỏ cả sản nghiệp, để tang lâu mà hại đến tính mạng, trẫm rất không cho là phải. Ta đã ít đức, không lấy gì làm cho trăm họ được yên, đến khi chết lại bắt dân chúng mặc áo xô gai, sớm tối khóc lóc, bớt ăn bớt uống, bỏ cả cúng tế, làm nặng thêm lỗi của ta, thiên hạ sẽ bảo ta là người thế nào? Trẫm thương mình tuổi nhỏ đã nối ngôi báu, ở trên các vương hầu, lúc nào cũng nghiêm kính sợ hãi, đã năm mươi sáu năm. Nhờ anh linh của tổ tông, được hoàng thiên tin giúp, bốn biển không lo ngại, biên thùy ít báo động, chết mà được xếp sau các tiên quân là may rồi, còn phải thương khóc làm gì? Trẫm từ khi đi xem gặt đến giờ bỗng không được khỏe, bệnh đã kéo dài, sợ không kịp dặn lại việc nối ngôi. Mà thái tử Dương Hoán tuổi đã đủ một kỷ, có nhiều độ lượng lớn, sáng suốt thành thật, trung hậu nghiêm trang, cung kính thuần hậu, có thể theo phép cũ của trẫm mà lên ngôi hoàng đế. Này con còn thơ ấu, hãy nhận lấy mệnh lớn, nối thân ta truyền nghiệp ta, làm rộng thêm công của đời trước. Lại nhờ các ngươi, quan và dân, một lòng giúp rập. Này Bá Ngọc, ngươi thật có tư cách của bậc trượng phu, hãy sửa sang giáo mác, phòng việc bất ngờ, chớ bỏ mệnh ấy, trẫm nhắm mắt cũng không còn điều gì phải ân hận. Việc tang thì ba ngày bỏ áo trở, nên thôi thương khóc; việc chôn thì theo Hán Văn Đế cốt cho kiệm ước, không xây lăng mộ riêng, nên để trẫm hầu bên cạnh tiên đế. Than ôi, mặt trời đã ngả nương dâu, tấc bóng khó dừng, giã từ cõi thế, nghìn năm vĩnh biệt. Các ngươi nên thật lòng, kính nghe lời trẫm, báo rõ cho các vương công, bày tỏ ra trong ngoài." Ngày Đinh Mão, vua băng ở điện Vĩnh Quang.
+* Một kỷ là mười hai năm, tính theo tuổi ta Dương Hoán vừa mười hai tuổi. Áo trở: áo tang.
+@ nhasu
+
+L> 史臣吳士連曰：古大順之世，人君能體信達順，以致中和，於是天不愛道，地不愛寳，降甘露，出醴泉，產芝草，而龍鳯龜麟諸福之物，莫不畢至。仁宗之世，祥瑞一何多耶。盖由人君所好，故人臣妄献之也。
+= Đời đại thuận ngày xưa, vua biết giữ điều tín, làm đến điều thuận để đạt trung hòa, cho nên trời không tiếc đạo, đất không tiếc của báu, sa móc ngọt, tuôn suối ngọt, mọc cỏ chi, mà các vật phúc lành như rồng, phượng, rùa, lân đều đến cả. Đời Nhân Tông điềm lành sao mà nhiều thế? Ấy là vì vua thích, cho nên bề tôi dâng bừa.
+
+C> 皇太子即位于柩前。令武衛黎伯玉宣示王侯及文武臣僚，退于大興門外，使諸城吏閉门謹守，毋得往來出入。仍命禁軍介之以兵，立天安殿下，既而令開右掖門，召群臣入于龍墀，使伯玉諭王侯及文武臣僚曰：「不幸先帝奄棄群臣，天位弗可久虚。惟予冲人，黾勉嗣之，卿等宜永肩乃心，夾輔王室，非特不負先帝注望之意，亦使世世子孫享其禄位。」群臣皆拜賀慟哭。使内人杜善、舍人蒲崇以其事告崇賢侯。詔天下諸鄕邑，各依本業如故，毋得藏匿迯亡盗賊，及鬪敺殺人者。
+= Hoàng thái tử lên ngôi trước linh cữu. Sai Vũ vệ Lê Bá Ngọc tuyên bảo các vương hầu và quan văn võ lui ra ngoài cửa Đại Hưng, sai lính coi các cửa thành đóng cửa canh giữ cẩn thận, không cho ai qua lại ra vào. Lại sai cấm quân mặc áo giáp cầm khí giới đứng dưới điện Thiên An, rồi sai mở cửa nách bên phải, gọi bầy tôi vào Long Trì, sai Bá Ngọc bảo các vương hầu và quan văn võ rằng: "Chẳng may tiên đế bỗng lìa bầy tôi, ngôi trời không thể bỏ trống lâu. Ta còn nhỏ tuổi, gắng gượng nối ngôi, các khanh nên bền lòng, giúp đỡ nhà vua, chẳng những không phụ lòng trông mong của tiên đế, mà còn để con cháu đời đời được hưởng lộc vị." Bầy tôi đều lạy mừng và khóc lóc thảm thiết. Sai Nội nhân Đỗ Thiện, Xá nhân Bồ Sùng đem việc ấy báo cho Sùng Hiền hầu. Xuống chiếu cho các hương ấp trong nước, ai theo nghề nấy như cũ, không được chứa giấu trộm cướp trốn tránh và kẻ đánh nhau giết người.
+@ nhasu, luat
+
+C> 壬午，群臣上表，殯于壼天殿。癸未，群臣受䘮服于永平閣外。甲申，群臣上表請御正殿。乙酉，始御天安殿視朝。詔群臣除䘮服。是日，幸那岸，觀宫女上火壇殉大行皇帝。
+= Ngày Nhâm Ngọ, bầy tôi dâng biểu, quàn vua ở điện Hồ Thiên. Ngày Quý Mùi, bầy tôi nhận áo tang ở ngoài gác Vĩnh Bình. Ngày Giáp Thân, bầy tôi dâng biểu xin vua ngự chính điện. Ngày Ất Dậu, vua bắt đầu ngự điện Thiên An coi chầu. Xuống chiếu cho bầy tôi bỏ áo tang. Ngày hôm ấy, vua đến bờ Na Ngạn xem cung nữ lên đàn lửa chết theo Đại Hành hoàng đế.
+* Đại Hành hoàng đế: cách gọi vua mới mất, chưa có thụy hiệu.
+@ nhasu
+
+H> 黎文休曰：人子生三年，然後出於𢙇抱，而免於父母。故自天子至於庶人，雖貴賤不同，而三年哀慕之情則一，盖所以報其劬勞也。矧神宗之於仁宗，鞠在宫中，恩莫厚焉。義當慎終追遠，其報可也。今未閲月，而遽命群臣除服，未卒哭，而迎两妃后入宫。不知當時將何以儀刑四海，表率百官哉。神宗雖幼弱，而在朝之臣，亦幸其短䘮無一言及之者。可謂朝無人矣。
+= Người ta sinh ra ba năm mới ra khỏi lòng ẵm bế, rời tay cha mẹ. Cho nên từ thiên tử đến dân thường, tuy sang hèn khác nhau, mà tình thương nhớ ba năm thì như một, ấy là để đền công khó nhọc nuôi nấng. Huống chi Thần Tông đối với Nhân Tông là người được nuôi trong cung, ơn không gì dày hơn. Theo nghĩa phải cẩn thận lúc đưa tiễn, tưởng nhớ về lâu dài, đền ơn như thế mới phải. Nay chưa được trọn tháng đã vội sai bầy tôi bỏ áo tang, chưa hết lễ tốt khốc đã đón hai phi hậu vào cung. Không biết lúc ấy lấy gì làm khuôn mẫu cho bốn biển, làm gương cho trăm quan? Thần Tông tuy còn thơ dại, nhưng các bề tôi ở triều cũng may được để tang ngắn, không ai nói một lời nào. Có thể nói là triều đình không có người.
+* Tốt khốc: lễ thôi khóc, làm sau khi chết khoảng một trăm ngày.
+@ nhasu
+
+L> 史臣吳士連曰：仁宗聖學高明，深識死生之故，如晝夜之必然。遺詔所言，言造乎理，足以覺夫不皷缶歌而爲大耋之嗟者，其爲教遠矣。雖然，在仁宗言之，則爲明道之言。在神宗行之，則爲失孝之舉。文休論之當也。
+= Nhân Tông học vấn cao sáng, hiểu sâu lẽ sống chết cũng tất nhiên như ngày với đêm. Lời trong di chiếu hợp với lẽ, đủ thức tỉnh những người không biết gõ chậu mà hát, chỉ than thở lúc tuổi già, lời dạy ấy sâu xa lắm. Nhưng Nhân Tông nói ra thì là lời nói làm sáng đạo, còn Thần Tông làm theo thì lại là việc mất đạo hiếu. Văn Hưu bàn thế là đúng.
+* "Gõ chậu mà hát" lấy ở quẻ Ly trong Kinh Dịch: mặt trời xế bóng, không gõ chậu mà hát thì chỉ than thở tuổi già.
+@ nhasu
+

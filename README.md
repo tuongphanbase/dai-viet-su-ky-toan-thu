@@ -4,7 +4,7 @@ Trang web: https://tuongphanbase.github.io/dai-viet-su-ky-toan-thu/
 
 Trang đọc bộ quốc sử theo từng giọng. Người chép việc ở giữa, lời bàn của Lê Văn Hưu (1272) ở bên trái, lời bàn của Ngô Sĩ Liên (1479) ở bên phải. Trên màn hình hẹp, ba giọng nối nhau và khác màu.
 
-Hiện có trọn Bản kỷ quyển 1 và quyển 2, từ năm 968 đến 1054, không lược: 482 đoạn, trong đó 12 lời bàn của Lê Văn Hưu và 28 lời bàn của Ngô Sĩ Liên. Đó là 2 trong 24 quyển của cả bộ.
+Hiện có trọn Bản kỷ quyển 1, 2 và 3, từ năm 968 đến 1138, không lược: 959 đoạn, trong đó 17 lời bàn của Lê Văn Hưu và 46 lời bàn của Ngô Sĩ Liên. Đó là 3 trong 24 quyển của cả bộ.
 
 ## Dùng thế nào
 
@@ -26,7 +26,7 @@ Nguồn và giấy phép nằm trong [NGUON.md](NGUON.md).
 - `index.html`, `doc.js`: giao diện và phần chạy của trang.
 - `su.js`: toàn bộ chữ của sách, dựng ra từ `nguon/dich/`. Đừng sửa tay.
 - `chu.woff2`, `chu-dau.woff2`: phông chữ Hán, chỉ gồm các chữ có trên trang.
-- `nguon/dich/`: bản dịch và chữ Hán, sáu tệp văn bản. Dấu đầu dòng: `##` đời vua, `#` năm, `T>` tóm tắt đời, `C>` chép việc, `H>` Lê Văn Hưu, `L>` Ngô Sĩ Liên, `=` lời dịch, `*` chú của người dịch, `@` chủ đề, `?` chữ còn ngờ.
+- `nguon/dich/`: bản dịch và chữ Hán, chín tệp văn bản, số đầu tên tệp là số quyển. Dấu đầu dòng: `##` đời vua, `#` năm, `T>` tóm tắt đời, `C>` chép việc, `H>` Lê Văn Hưu, `L>` Ngô Sĩ Liên, `=` lời dịch, `*` chú của người dịch, `@` chủ đề, `?` chữ còn ngờ.
 - `nguon/sua-chu.tsv`: từng chỗ đã sửa so với Wikisource.
 - `giay-phep/`: giấy phép của phông chữ Hán.
 

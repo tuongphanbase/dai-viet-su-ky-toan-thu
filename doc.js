@@ -67,10 +67,11 @@ sach.addEventListener('click',e=>{
 });
 
 // ---- thước năm ----
-const D0=968,D1=1054,SO=D1-D0+1,thuoc=$('#thuoc'),lop=[];
+const D0=968,D1=1138,SO=D1-D0+1,thuoc=$('#thuoc'),lop=[];
 for(let n=D0;n<=D1;n++){const a=nam.filter(N=>N.n===n);lop.push({n,a,chu:a.reduce((s,N)=>s+N.chu,0),h:a.reduce((s,N)=>s+N.h,0),l:a.reduce((s,N)=>s+N.l,0)})}
 const MAX=Math.max(...lop.map(x=>x.chu)); let dang=0, hop=null; // hop: tập mục đang lọc
-const DOI=[['Đinh',968,980],['Tiền Lê',981,1009],['Lý Thái Tổ',1010,1028],['Lý Thái Tông',1029,1054]];
+const DOI=[['Đinh',968,980],['Tiền Lê',981,1009],['Lý Thái Tổ',1010,1028],['Lý Thái Tông',1029,1054],['Lý Thánh Tông',1055,1072],['Lý Nhân Tông',1073,1127],['Lý Thần Tông',1128,1138]];
+const but=document.createElement('canvas').getContext('2d'),rong=t=>{if(!but)return t.length*7;but.font='500 12.5px Commissioner,sans-serif';return but.measureText(t).width};
 function ve(){
   const W=thuoc.clientWidth-parseFloat(getComputedStyle(thuoc).paddingLeft)*2||300,b=W/SO,cao=24,day=38;let s='';
   lop.forEach((x,i)=>{
@@ -78,11 +79,14 @@ function ve(){
     const k=hop?x.a.reduce((q,N)=>q+N.mm.reduce((z,M)=>z+(hop.has(M)?M.vi.length:0),0),0):x.chu, hk=!k?0:hop?Math.max(8,h):h; // đang lọc: cả cột năm ấy đậm lên, thấp nhất 8px cho dễ thấy
     if(hop)s+=`<rect x="${X}" y="${day-h}" width="${Math.max(1,b-1)}" height="${h}" fill="var(--ke)" opacity=".55"/>`;
     s+=`<rect x="${X}" y="${day-hk}" width="${Math.max(1,b-1)}" height="${hk}" fill="var(--${i===dang?'muc':'cot'})"/>`;
-    if(x.h)s+=`<circle cx="${X+b/2-.5}" cy="${day-h-5}" r="${Math.min(2.6,b/2)}" fill="var(--huu)"/>`;
-    if(x.l)s+=`<circle cx="${X+b/2-.5}" cy="${day-h-5-(x.h?6:0)}" r="${Math.min(2.6,b/2)}" fill="var(--lien)"/>`;
+    if(x.h)s+=`<circle cx="${X+b/2-.5}" cy="${day-h-5}" r="${Math.max(1.5,Math.min(2.6,b/2))}" fill="var(--huu)"/>`;
+    if(x.l)s+=`<circle cx="${X+b/2-.5}" cy="${day-h-5-(x.h?6:0)}" r="${Math.max(1.5,Math.min(2.6,b/2))}" fill="var(--lien)"/>`;
   });
   s+=`<rect x="${dang*b-1}" y="${day+1}" width="${b+1}" height="3" fill="var(--muc)"/>`;
-  DOI.forEach(([t,a,z],i)=>{const X=(a-D0)*b;s+=`<text x="${X+(i?4:0)}" y="${day+15}" font-size="12.5" font-weight="500" font-family="Commissioner,sans-serif" fill="var(--mo)">${W<520?t.replace('Lý ',''):t}</text>`+(i?`<line x1="${X-.5}" x2="${X-.5}" y1="${day+4}" y2="${day+16}" stroke="var(--mo)"/>`:'')});
+  // tên đời dưới thước: đủ chỗ thì ghi cả, chật thì bỏ chữ Lý từ vua thứ hai, chật nữa thì chỉ ghi tên nhà. Tên cuối được lấn sang lề phải một chút
+  const kieu=[DOI.map(x=>x[0]),DOI.map((x,i)=>i>2?x[0].replace('Lý ',''):x[0]),DOI.map((x,i)=>i>2?'':x[0].replace(/^Lý .*/,'Lý'))];
+  const ten=kieu.find(k=>k.every((t,i)=>{const cuoi=k.findIndex((u,j)=>j>i&&u),den=cuoi<0?SO:DOI[cuoi][1]-D0;return rong(t)+(i?9:5)-(cuoi<0?15:0)<=(den-DOI[i][1]+D0)*b}))||kieu[2];
+  DOI.forEach(([,a],i)=>{const X=(a-D0)*b;s+=(ten[i]?`<text x="${X+(i?4:0)}" y="${day+15}" font-size="12.5" font-weight="500" font-family="Commissioner,sans-serif" fill="var(--mo)">${ten[i]}</text>`:'')+(i?`<line x1="${X-.5}" x2="${X-.5}" y1="${day+4}" y2="${day+(ten[i]?16:9)}" stroke="var(--mo)"/>`:'')});
   thuoc.innerHTML=`<svg aria-hidden="true">${s}</svg>`;
 }
 function ghi(N){
@@ -153,7 +157,7 @@ function loc(nhay){
   muc.forEach(M=>{let ok=!co||hop.has(M); if(!ok&&viecTat&&M.k==='C')ok=muc.some((K,j)=>j>M.i&&j<M.i+4&&K.theo===M&&K!==M&&hop.has(K)); M.el.classList.toggle('an',!ok)});
   nam.forEach(N=>{const con=N.mm.some(M=>(!co||hop.has(M))&&hien(M));N.el.classList.toggle('an',!con)});
   SU.forEach((d,i)=>document.getElementById('doi-'+(i+1)).classList.toggle('an',!nam.some(N=>N.di===i&&!N.el.classList.contains('an'))));
-  $('#kq').textContent=!co?'':so?`${so} đoạn${q?` có "${q}"`:''}${cd?`, chủ đề ${CD[cd].toLowerCase()}`:''}. Cột đậm trên thước là những năm có.`:`Không thấy đoạn nào${q?` có "${q}"`:''}${cd?` trong chủ đề ${CD[cd].toLowerCase()}`:''} ở hai quyển này.`;
+  $('#kq').textContent=!co?'':so?`${so} đoạn${q?` có "${q}"`:''}${cd?`, chủ đề ${CD[cd].toLowerCase()}`:''}. Cột đậm trên thước là những năm có.`:`Không thấy đoạn nào${q?` có "${q}"`:''}${cd?` trong chủ đề ${CD[cd].toLowerCase()}`:''} ở ba quyển này.`;
   $('#moloc').classList.toggle('co',co);
   ve();if(nhay){dem0();const N=co?nam.find(N=>!N.el.classList.contains('an')):cuoi;if(N)N.el.scrollIntoView({block:'start'})}
   cuoi=null;theo();

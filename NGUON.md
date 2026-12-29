@@ -10,10 +10,13 @@ Chép tháng 12/2026 từ Wikisource tiếng Trung, giấy phép [CC BY-SA 4.0](
 
 - [Bản kỷ quyển 1](https://zh.wikisource.org/wiki/%E5%A4%A7%E8%B6%8A%E5%8F%B2%E8%A8%98%E5%85%A8%E6%9B%B8/%E6%9C%AC%E7%B4%80%E5%8D%B7%E4%B9%8B%E4%B8%80)
 - [Bản kỷ quyển 2](https://zh.wikisource.org/wiki/%E5%A4%A7%E8%B6%8A%E5%8F%B2%E8%A8%98%E5%85%A8%E6%9B%B8/%E6%9C%AC%E7%B4%80%E5%8D%B7%E4%B9%8B%E4%BA%8C)
+- [Bản kỷ quyển 3](https://zh.wikisource.org/wiki/%E5%A4%A7%E8%B6%8A%E5%8F%B2%E8%A8%98%E5%85%A8%E6%9B%B8/%E6%9C%AC%E7%B4%80%E5%8D%B7%E4%B9%8B%E4%B8%89)
 
-Wikisource ghi rằng bản gõ này chưa được hiệu đính. Claude đã so bằng mắt cả hai quyển với [ảnh bản in ở Tokyo năm 1885](https://commons.wikimedia.org/wiki/File:NDL776355_%E5%A4%A7%E8%B6%8A%E5%8F%B2%E8%A8%98%E5%85%A8%E6%9B%B8_%EF%BC%93,%EF%BC%94_%E6%9C%AC%E7%B4%80%E5%85%A8%E6%9B%B8_part1.pdf) (thư viện Quốc hội Nhật Bản, thuộc phạm vi công cộng) và sửa 189 chỗ, cùng 17 chỗ chỉ sửa dấu câu. Danh sách đủ ở `nguon/sua-chu.tsv`. Chưa có người biết chữ Hán kiểm lại, nên vẫn có thể sót.
+Wikisource ghi rằng bản gõ này chưa được hiệu đính. Claude đã so bằng mắt cả ba quyển với [ảnh bản in ở Tokyo năm 1885](https://commons.wikimedia.org/wiki/File:NDL776355_%E5%A4%A7%E8%B6%8A%E5%8F%B2%E8%A8%98%E5%85%A8%E6%9B%B8_%EF%BC%93,%EF%BC%94_%E6%9C%AC%E7%B4%80%E5%85%A8%E6%9B%B8_part1.pdf) (thư viện Quốc hội Nhật Bản, thuộc phạm vi công cộng) và sửa 297 chỗ, cùng 22 chỗ chỉ sửa dấu câu. Danh sách đủ ở `nguon/sua-chu.tsv`. Chưa có người biết chữ Hán kiểm lại, nên vẫn có thể sót.
 
-Những chữ mà bản in cũng có vẻ sai được giữ nguyên và ghi ở dòng `?` trong `nguon/dich/`.
+Những chữ mà bản in cũng có vẻ sai được giữ nguyên và ghi ở dòng `?` hoặc dòng `*` trong `nguon/dich/`.
+
+Bản in năm 1885 để ô trống từ giữa chuyện năm 1096 đến đầu năm 1102, nên đoạn ấy chỉ theo Wikisource, không so được. Năm 1133 không có trong cả hai bản.
 
 Link ảnh trang sách có thể lệch một trang ở những năm sách chép dài qua nhiều trang.
 
