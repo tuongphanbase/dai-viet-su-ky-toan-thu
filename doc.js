@@ -129,7 +129,9 @@ let cd=null,q='';
 // mở, đóng ô tìm làm thanh trên cao, thấp đi: giữ đoạn đang đọc ở ngay dưới thanh, không để thanh che
 const giuCho=f=>{const T=$('#thanh'),dinh=T.getBoundingClientRect().top<=1,day=T.getBoundingClientRect().bottom;
   const M=dinh&&muc.find(M=>M.el.offsetParent&&M.el.getBoundingClientRect().bottom>day),cach=M?M.el.getBoundingClientRect().top-day:0;
-  f();dem0();if(M)scrollBy(0,M.el.getBoundingClientRect().top-T.getBoundingClientRect().bottom-cach)};
+  const R=document.documentElement.style;R.overflowAnchor='none'; // tắt neo cuộn của trình duyệt trong lúc đổi, tự bù cho đúng
+  f();dem0();if(M)scrollBy(0,M.el.getBoundingClientRect().top-T.getBoundingClientRect().bottom-cach);
+  requestAnimationFrame(()=>requestAnimationFrame(()=>{R.overflowAnchor=''}))};
 $('#moloc').addEventListener('click',e=>{const b=e.currentTarget,m=$('#loc').hidden;giuCho(()=>{$('#loc').hidden=!m;b.setAttribute('aria-expanded',String(m))});if(m)$('#tim').focus({preventScroll:true})});
 $('#chude').innerHTML=Object.keys(CD).map(k=>`<button class="nut" data-cd="${k}" aria-pressed="false">${CD[k]}</button>`).join('');
 $('#chude').addEventListener('click',e=>{const b=e.target.closest('[data-cd]');if(!b)return;cd=cd===b.dataset.cd?null:b.dataset.cd;document.querySelectorAll('[data-cd]').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.cd===cd)));loc(true)});
